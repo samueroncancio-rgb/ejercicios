@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Rock Band | Landing Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,600;14..32,700;14..32,800;14..32,900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="main-header">
+    <div class="container header-container">
+      <div class="logo">
+        <h1>ROCK<br>BAND</h1>
+      </div>
+      
+      <!-- Botón hamburguesa (solo visible en móvil) -->
+      <button class="hamburger" id="hamburgerBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      
+      <nav class="navbar" id="navbarNav">
+        <ul class="nav-menu">
+          <li><a href="#home" class="nav-link">INICIO</a></li>
+          <li><a href="#events" class="nav-link">EVENTOS</a></li>
+          <li><a href="#about" class="nav-link">NOSOTROS</a></li>
+          <li><a href="#multimedia" class="nav-link">MULTIMEDIA</a></li>
+          <li><a href="#contact" class="nav-link">CONTACTO</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <h1>ROCK <span>LEGACY</span></h1>
+        <p class="hero-tagline">THE SOUND OF REBELLION</p>
+        <button class="btn-cta" id="heroBtn">COMPRAR TICKETS</button>
+      </div>
+    </section>
+
+    <!-- ================= EVENTS ================= -->
+    <section class="events" id="events">
+      <div class="container">
+        <div class="table-wrapper">
+          <table class="events-table">
+            <thead>
+              <tr><th class="event-col">Event</th><th class="date-col">Date</th><th class="location-col">Location</th><th class="desc-col">Description</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="event-col">1st May</td><td class="date-col">Mundo</td><td class="location-col">Són El Sol</td><td class="desc-col">BAT NOM</td></tr>
+              <tr><td class="event-col">15 MAY</td><td class="date-col">Mundo</td><td class="location-col">Así El Sol</td><td class="desc-col">BAT NOM</td></tr>
+              <tr><td class="event-col">21 MAY</td><td class="date-col">Semiotica</td><td class="location-col">Són El Sol</td><td class="desc-col">BAT NOM</td></tr>
+              <tr><td class="event-col">21 MAY</td><td class="date-col">Repositorio</td><td class="location-col">Són El Sol</td><td class="desc-col">BAT NOM</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="about" id="about">
+      <div class="container">
+        <h2 class="about-title-mobile">The band is currently on the road playing sold-out arenas all across the world</h2>
+        <div class="about-content">
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1540039155733-5bb30b53aa14?q=80&w=800&auto=format" alt="Banda en concierto">
+          </div>
+          <div class="about-text">
+            <p>With a new album out and a world tour underway, the band is showing no signs of slowing down. The new album "Echoes of Tomorrow" has been praised by critics and fans alike, showcasing the band's evolution while staying true to their rock roots.</p>
+            <p>The current tour features an impressive light show and setlist that spans their entire career, from early hits to new favorites. Don't miss your chance to see them live.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MULTIMEDIA ================= -->
+    <section class="multimedia" id="multimedia">
+      <div class="container">
+        <h2 class="section-title">MULTIMEDIA</h2>
+        <div class="multimedia-grid">
+          <!-- Galería de 8 fotos (4x2 en desktop, 4x2 también en móvil) -->
+          <div class="gallery-grid">
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1540039155733-5bb30b53aa14?q=80&w=400&auto=format" alt="Concierto 1"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1511735111819-9a3f7709049c?q=80&w=400&auto=format" alt="Concierto 2"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?q=80&w=400&auto=format" alt="Público 1"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1501612780327-45045538702b?q=80&w=400&auto=format" alt="Guitarrista"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?q=80&w=400&auto=format" alt="Batería"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?q=80&w=400&auto=format" alt="Multitud"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1429962714451-bb934ecdc4ec?q=80&w=400&auto=format" alt="Escenario"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1498038432885-c6f3f1b912ee?q=80&w=400&auto=format" alt="Rock show"></div>
+          </div>
+          <!-- Video (solo visible en desktop, oculto en móvil) -->
+          <div class="video-container">
+            <iframe src="https://www.youtube.com/embed/9vQaVIoEjOM" title="Video musical banda" frameborder="0" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="main-footer" id="contact">
+    <div class="container footer-content">
+      <div class="social">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+        <a href="#"><i class="fab fa-spotify"></i></a>
+      </div>
+      <p>&copy; 2026 ROCK BAND - Todos los derechos reservados</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

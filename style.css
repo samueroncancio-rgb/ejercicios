@@ -1,0 +1,535 @@
+/* ================================================
+   style.css - Landing Page Banda de Rock
+   Desktop + Responsive Móvil
+================================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-red: #e63946;
+  --primary-red-dark: #b91c2c;
+  --dark-bg: #0a0a0a;
+  --dark-card: #111111;
+  --gray-border: #222222;
+  --text-light: #f0f0f0;
+  --text-muted: #aaaaaa;
+}
+
+body {
+  font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  background-color: var(--dark-bg);
+  color: var(--text-light);
+  line-height: 1.5;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+/* ========== HEADER ========== */
+.main-header {
+  background: rgba(0, 0, 0, 0.95);
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 2px solid var(--primary-red);
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 0;
+  flex-wrap: wrap;
+}
+
+.logo h1 {
+  font-size: 1.8rem;
+  line-height: 1.2;
+  background: linear-gradient(135deg, #fff, var(--primary-red));
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* Botón hamburguesa (solo visible en móvil) */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 30px;
+  height: 22px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  z-index: 1100;
+}
+
+.hamburger span {
+  width: 100%;
+  height: 3px;
+  background-color: var(--primary-red);
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+/* Navegación desktop */
+.navbar {
+  display: block;
+}
+
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-menu li a {
+  color: var(--text-light);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 0.5rem 0;
+  display: inline-block;
+  transition: all 0.2s ease;
+}
+
+.nav-menu li a:hover {
+  color: var(--primary-red);
+  transform: translateY(-2px);
+}
+
+/* ========== HERO ========== */
+.hero {
+  background: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.85)),
+    url('https://images.unsplash.com/photo-1501612780327-45045538702b?q=80&w=2070&auto=format') center/cover no-repeat;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  border-bottom: 3px solid var(--primary-red);
+}
+
+.hero-content {
+  width: 100%;
+  padding: 2rem;
+}
+
+.hero h1 {
+  font-size: 5rem;
+  text-transform: uppercase;
+  text-shadow: 4px 4px 0 var(--primary-red);
+  margin-bottom: 1rem;
+}
+
+.hero h1 span {
+  display: inline;
+  font-size: 4rem;
+}
+
+.hero-tagline {
+  font-size: 1.3rem;
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin-bottom: 2rem;
+  color: #ddd;
+}
+
+.btn-cta {
+  background: var(--primary-red);
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: white;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 5px 15px rgba(230, 57, 70, 0.4);
+}
+
+.btn-cta:hover {
+  background: var(--primary-red-dark);
+  transform: scale(1.02);
+}
+
+/* ========== EVENTS ========== */
+.events {
+  padding: 2rem 0;
+  border-bottom: 1px solid var(--gray-border);
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  background: var(--dark-card);
+  border-radius: 16px;
+  padding: 0.5rem;
+}
+
+.events-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.events-table th,
+.events-table td {
+  padding: 1rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #2a2a2a;
+}
+
+.events-table th {
+  background-color: #1a1a1a;
+  color: var(--primary-red);
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.events-table td {
+  color: var(--text-muted);
+}
+
+.events-table tr:hover {
+  background: #1a1a1a;
+}
+
+/* ========== ABOUT ========== */
+.about {
+  padding: 3rem 0;
+  border-bottom: 1px solid var(--gray-border);
+}
+
+/* Título que se muestra SOLO en móvil (oculto en desktop) */
+.about-title-mobile {
+  display: none;
+}
+
+.about-content {
+  display: flex;
+  gap: 3rem;
+  align-items: center;
+}
+
+.about-text {
+  flex: 1;
+}
+
+.about-text h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  color: var(--primary-red);
+  line-height: 1.3;
+}
+
+.about-text p {
+  margin-bottom: 1rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.about-image {
+  flex: 1;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+/* ========== MULTIMEDIA ========== */
+.multimedia {
+  padding: 3rem 0;
+  border-bottom: 1px solid var(--gray-border);
+}
+
+.section-title {
+  font-size: 2.2rem;
+  text-align: center;
+  margin-bottom: 2.5rem;
+  color: var(--primary-red);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* Grid principal: dos columnas (fotos | video) */
+.multimedia-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+/* Galería de fotos: 4 columnas x 2 filas */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.gallery-item {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.gallery-item:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 20px rgba(230, 57, 70, 0.3);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.05);
+}
+
+/* Video contenedor */
+.video-container {
+  width: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  background: var(--dark-card);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+}
+
+.video-container iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  display: block;
+  border: none;
+}
+
+/* ========== FOOTER ========== */
+.main-footer {
+  background: #030303;
+  padding: 2rem 0;
+  border-top: 2px solid var(--primary-red);
+  text-align: center;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+}
+
+.social {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.social a {
+  color: var(--text-light);
+  font-size: 1.5rem;
+  transition: all 0.2s ease;
+}
+
+.social a:hover {
+  color: var(--primary-red);
+  transform: translateY(-3px);
+}
+
+.main-footer p {
+  font-size: 0.8rem;
+  opacity: 0.7;
+}
+
+/* ========== SMOOTH SCROLL ========== */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ================================================
+   RESPONSIVE MÓVIL (max-width: 767px)
+   ================================================ */
+@media (max-width: 767px) {
+
+  /* ===== 1. HEADER: Hamburguesa activa ===== */
+  .hamburger {
+    display: flex;
+  }
+
+  .navbar {
+    display: none;
+    width: 100%;
+    background: #0a0a0af2;
+    backdrop-filter: blur(12px);
+    margin-top: 1rem;
+    border-radius: 20px;
+    padding: 1rem;
+  }
+
+  .navbar.active {
+    display: block;
+  }
+
+  .nav-menu {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+
+  .nav-menu li a {
+    font-size: 1.1rem;
+    padding: 0.5rem;
+  }
+
+  .header-container {
+    flex-wrap: wrap;
+  }
+
+  /* ===== 2. HERO: Centrado y ajustado ===== */
+  .hero {
+    min-height: 60vh;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero h1 span {
+    font-size: 2rem;
+    display: block;
+  }
+
+  .hero-tagline {
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+  }
+
+  .btn-cta {
+    padding: 0.8rem 1.5rem;
+    font-size: 0.9rem;
+  }
+
+  /* ===== 3. EVENTOS: Solo columnas Evento y Descripción ===== */
+  .events-table .date-col,
+  .events-table .location-col,
+  .events-table th.date-col,
+  .events-table th.location-col {
+    display: none;
+  }
+
+  .events-table td.date-col,
+  .events-table td.location-col {
+    display: none;
+  }
+
+  .events-table th.event-col,
+  .events-table th.desc-col,
+  .events-table td.event-col,
+  .events-table td.desc-col {
+    display: table-cell;
+  }
+
+  /* ===== 4. ABOUT: Título centrado arriba, imagen izquierda, texto derecha ===== */
+  .about-title-mobile {
+    display: block;
+    font-size: 1.5rem;
+    text-align: center;
+    color: var(--primary-red);
+    margin-bottom: 1.5rem;
+    line-height: 1.3;
+  }
+
+  /* Ocultamos el título que estaba dentro de .about-text en desktop */
+  .about-text h2 {
+    display: none;
+  }
+
+  .about-content {
+    flex-direction: row;
+    gap: 1rem;
+    align-items: flex-start;
+  }
+
+  .about-image {
+    flex: 1;
+  }
+
+  .about-text {
+    flex: 1;
+  }
+
+  .about-text p {
+    font-size: 0.8rem;
+    margin-bottom: 0.5rem;
+  }
+
+  /* ===== 5. MULTIMEDIA: Video desaparece, galería mantiene 4 columnas y 2 filas ===== */
+  .multimedia-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .video-container {
+    display: none;
+  }
+
+  /* La galería se mantiene con 4 columnas en móvil */
+  .gallery-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.5rem;
+  }
+
+  .section-title {
+    font-size: 1.8rem;
+  }
+
+  /* ===== 6. FOOTER: Solo organizado ===== */
+  .footer-content {
+    gap: 0.8rem;
+  }
+
+  .social {
+    gap: 1.2rem;
+  }
+
+  .social a {
+    font-size: 1.3rem;
+  }
+
+  .main-footer p {
+    font-size: 0.7rem;
+  }
+
+  /* Ajustes de padding en contenedor */
+  .container {
+    padding: 1.2rem 0;
+  }
+}
+
+/* Tablet (ajustes menores) */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .hero h1 {
+    font-size: 3.5rem;
+  }
+
+  .hero h1 span {
+    font-size: 2.8rem;
+  }
+
+  .gallery-grid {
+    gap: 0.8rem;
+  }
+}
